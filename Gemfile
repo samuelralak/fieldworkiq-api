@@ -43,6 +43,6 @@ group :development, :test do
   gem "rubocop-rails-omakase", require: false
 end
 
-gem "ruby_llm", "~> 1.12"
+gem "ruby_llm", "~> 1.14"
 
 gem "dotenv-rails", "~> 3.2"
